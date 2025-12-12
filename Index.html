@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overcoming the Fear of Speaking</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Base Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; line-height: 1.7; background: linear-gradient(135deg, #f5f7fa, #c3cfe2); color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Container */
+    .container { max-width: 900px; margin: 50px auto; padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); animation: fadeIn 1s ease-in-out; }
+
+    /* Header */
+    header { text-align: center; margin-bottom: 40px; }
+    header h1 { font-size: 2.5rem; color: #1a1a1a; margin-bottom: 15px; animation: slideDown 1s ease; }
+    .author { font-style: italic; color: #555; margin-bottom: 20px; }
+
+    /* Author Photo */
+    .author-photo { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 4px solid #1a73e8; margin: 0 auto 25px; display: block; transition: transform 0.3s; }
+    .author-photo:hover { transform: scale(1.05); }
+
+    /* Article */
+    article p { margin-bottom: 18px; font-size: 1.1rem; }
+    article p strong { color: #1a73e8; }
+
+    /* Pull Quote */
+    .pull-quote { font-size: 1.2rem; font-style: italic; color: #1a73e8; border-left: 4px solid #1a73e8; padding-left: 15px; margin: 20px 0; }
+
+    /* PDF Embed */
+    .pdf-viewer { margin: 30px 0; border: 2px solid #1a73e8; border-radius: 10px; overflow: hidden; }
+    .pdf-viewer iframe { width: 100%; height: 600px; border: none; }
+
+    /* Download Button */
+    .pdf-link { text-align: center; margin-top: 20px; }
+    .pdf-link a { display: inline-block; padding: 15px 30px; background: #1a73e8; color: #fff; font-weight: bold; border-radius: 10px; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+    .pdf-link a:hover { background: #155ab6; transform: translateY(-3px); }
+
+    /* Footer */
+    footer { text-align: center; margin-top: 50px; padding: 15px; font-size: 0.9rem; color: #777; border-top: 1px solid #ddd; }
+
+    /* Scroll Button */
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #1a73e8;
+      color: #fff;
+      border: none;
+      padding: 14px 18px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    #scrollTopBtn:hover { background: #155ab6; }
+
+    /* Animations */
+    @keyframes fadeIn { from {opacity:0} to {opacity:1} }
+    @keyframes slideDown { from {transform: translateY(-50px); opacity:0} to {transform: translateY(0); opacity:1} }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Overcoming the Fear of Speaking in Today’s Modern World</h1>
+      <img src="Eng.png" alt="Umar Mohd" class="author-photo">
+      <div class="author">By Umar Mohd | Student Writer</div>
+    </header>
+
+    <article>
+      <p>Good day everyone,</p>
+      <p>Today, I want to speak about a challenge that many people around the world face: <strong>the fear of speaking</strong>, especially speaking English. This fear affects students, workers, and even talented individuals who have strong ideas but feel too shy or afraid to express them.</p>
+
+      <p class="pull-quote">“Confidence is not built in silence — it grows each time you speak.”</p>
+
+      <p>In today’s modern world, speaking confidently is more important than ever. Communication connects people across countries, cultures, and backgrounds. English, especially, has become a global tool. It is the language of education, technology, business, and international communication. Fear of speaking closes doors to opportunities.</p>
+
+      <p>Most people fear being judged for mistakes. But everyone makes mistakes, even native speakers. Mistakes are signs of growth, not failure.</p>
+
+      <p>The biggest problem with fear is that it silently holds people back. Fear keeps you quiet when you have something important to say. Taking a step forward, even imperfectly, is winning against fear.</p>
+
+      <p>Overcoming the fear of speaking requires practice, courage, and patience. Start small: read aloud daily, speak a few sentences with friends, use new words. Mistakes should be celebrated as progress.</p>
+
+      <p>Communication is not about perfection; it is about connection. People want to understand your ideas and thoughts, not judge your grammar. Confidence and clarity are what truly matter.</p>
+
+      <p>Those who speak boldly will stand out. Speaking confidently opens doors, builds relationships, and allows participation in global conversations. Your voice is your power — use it.</p>
+
+      <p>In conclusion, fear is natural but should never stop us. To succeed in today’s world, we must speak, express, and share ideas without being controlled by fear. Let us take the first step, choose courage, and grow through practice.</p>
+
+      <p>Thank you.</p>
+    </article>
+
+    <div class="pdf-viewer">
+      <iframe src="article.pdf"></iframe>
+    </div>
+
+    <div class="pdf-link">
+      <a href="article.pdf" download>Download Full PDF</a>
+    </div>
+
+    <footer>
+      &copy; 2025 Umar Mohd | All Rights Reserved
+    </footer>
+  </div>
+
+  <button id="scrollTopBtn" onclick="scrollTop()">↑</button>
+
+  <script>
+    // Show scroll button
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        document.getElementById('scrollTopBtn').style.display = "block";
+      } else {
+        document.getElementById('scrollTopBtn').style.display = "none";
+      }
+    };
+
+    function scrollTop() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+
+</body>
+</html>
